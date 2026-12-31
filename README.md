@@ -13,18 +13,17 @@ A lightweight, 60 FPS **J.A.R.V.I.S.-style Windows 10 desktop assistant** built 
 - **Lock-Screen Audio Mode:** Detects Windows Secure Desktop cleanly, pauses 60 FPS rendering to save resources, keeps voice/timers/media/notes/Q&A running, and flushes queued results on unlock.
 - **Startup Auto-Update Checker:** Scans PyPI (core dependencies) and optional GitHub Releases (`GITHUB_REPO=owner/repo`) in the background on launch and reports updates inside the Master Result Panel.
 
-## Quick Start (One-Click First-Time Setup)
-1. Double-click **`Setup_JarvisCore.bat`** (or run in terminal):
-   ```bash
-   python -m pip install -r requirements.txt
-   python setup_wizard.py
-   ```
-   The setup wizard checks all dependencies, sets up your local `.env` with `GEMINI_API_KEY` (never uploaded to GitHub), initializes `data/jarvis.db`, configures the auto-updater repo, and optionally pre-caches instant voice clips into `tts_cache/`.
-2. Launch JarvisCore:
-   ```bash
-   python main.py
-   ```
-You can also run `python setup_wizard.py --check` anytime to verify your environment.
+## Quick Start (Windows Admin Installer — Recommended)
+1. Download **`JarvisCore_Setup.exe`** from the [**Releases**](https://github.com/virajgipta821-prog/JarvisCore/releases) tab.
+2. Run **`JarvisCore_Setup.exe`** (approve the official Windows UAC prompt — JarvisCore runs strictly in **Administrator mode**).
+3. Choose install folder (`C:\Program Files\JarvisCore`), optionally paste your `GEMINI_API_KEY`, and click **Install**.
+
+### Build From Source
+```bash
+python -m pip install -r requirements.txt
+python main.py
+```
+To rebuild the Admin setup installer yourself, run **`Build_Setup_EXE.bat`** (outputs `dist_setup\JarvisCore_Setup.exe`). You can also run `python setup_wizard.py --check` anytime to verify your environment.
 
 ## Optional Modes
 - **Administrator Mode (official Windows UAC prompt):** Double-click `Run_JarvisCore_Admin.bat`

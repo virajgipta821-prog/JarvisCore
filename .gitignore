@@ -19,6 +19,8 @@ __pycache__/
 # Build & packaging outputs
 build/
 dist/
+dist_setup/
+JarvisCore_payload.zip
 *.spec.bak
 
 # IDE / OS metadata
