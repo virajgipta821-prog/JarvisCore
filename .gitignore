@@ -1,0 +1,31 @@
+# Secrets & local config (NEVER commit!)
+.env
+*.env
+.env.*
+secrets.json
+
+# Local runtime memory & caches
+data/
+*.db
+*.db-wal
+*.db-shm
+tts_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+*.tmp
+
+# Build & packaging outputs
+build/
+dist/
+dist_setup/
+JarvisCore_payload.zip
+*.spec.bak
+
+# IDE / OS metadata
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.swp
