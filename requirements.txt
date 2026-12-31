@@ -1,0 +1,29 @@
+# JarvisCore v11.0 Dependencies (Windows 10, lightweight profile)
+google-genai>=2.0.0
+pydantic>=2.0.0
+PySide6-Essentials>=6.7.0
+psutil>=6.0.0
+pycaw>=20240210
+comtypes>=1.4.0
+Pillow>=10.0.0
+mss>=9.0.0
+SpeechRecognition>=3.10.0
+edge-tts>=6.1.0
+pyttsx3>=2.90
+pywin32>=306
+keyboard>=0.13.5
+pyperclip>=1.9.0
+pydirectinput>=1.0.4
+pyinstaller>=6.0.0
+
+# Optional MP3 playback backend (native Windows MCI playback is built in)
+# pygame>=2.6.0  # Note: Python 3.14 on Windows uses built-in Windows MCI
+
+# Optional microphone backend for SpeechRecognition push-to-talk
+# (Requires PortAudio / wheel for your Python version; app degrades gracefully if absent)
+# PyAudio>=0.2.14
+
+# Optional automation/window helpers (native Win32 ctypes fallbacks are built in)
+# pyautogui>=0.9.54
+# pygetwindow>=0.0.9
+# pywhatkit>=5.4  # Not required; play_youtube uses built-in urllib.request
